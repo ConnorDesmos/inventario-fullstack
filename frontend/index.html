@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Mi Inventario</title>
+</head>    
+<body>
+    <h1>Control de Inventario</h1>
+
+    <!--Formulario para enviar datos-->
+    <form id="formulario-producto">
+        <input type="text" id="nombre" placeholder="Nombre del producto" required>
+        <input type="number" step="0.01" id="precio" placeholder="Precio" required>
+        <button type="submit">Guardar Producto</button>
+    </form>
+
+    <hr>
+
+    <!--Lista donde mostraremoslo que viene de la Base de Datos-->
+    <h2>Productos Guardados:</h2>
+    <ul id="lista-productos"></ul>
+
+    <!--Conectamos la logica de JavaScript al final-->
+    <script src="app.js"></script>
+</body>
+</html>
